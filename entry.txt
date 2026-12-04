@@ -1,0 +1,1 @@
+It benchmarked, ablated, and hill-climbed its way to a punchline that lands like a merge conflict.
